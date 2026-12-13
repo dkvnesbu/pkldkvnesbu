@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#16171A">
+    <meta name="description" content="Cari data penempatan PKL siswa dan guru pembimbing Jurusan DKV SMK Negeri 1 Bumijawa menggunakan NIS atau NIP.">
+    <title>PKL DKV — SMK Negeri 1 Bumijawa</title>
+    <link rel="preconnect" href="https://docs.google.com">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <main class="lookup-layout">
+      <header class="lookup-topbar">
+        <div class="brand">
+          <img class="school-logo" src="https://blogger.googleusercontent.com/img/a/AVvXsEj0V0NtfF0NM9w1YX1E1P7UVZyENeX1AbQglTqN5E5TpqdFkCHfhxFOytoK2AQdI-xtMlSkeSLB0l9T47xZK5jtxF_UbJyYFkRthDtjD2FVkltW-EeO0J4psapregEOmL3vQIMURrCjtGQgTkcpCkrFnmSQp3ejlXEN7-hzIuEna3FAGYoocGUG4d2e9mg" alt="Logo DKV SMK Negeri 1 Bumijawa">
+          <span class="brand-copy"><strong>PKL DKV</strong><small>SMK Negeri 1 Bumijawa</small></span>
+        </div>
+        <div class="topbar-meta"><span><span class="live-dot"></span><span id="data-status">Menghubungkan data</span></span><span class="year-chip">2026 / 2027</span></div>
+      </header>
+      <section class="lookup-hero">
+        <p class="eyebrow">DESAIN KOMUNIKASI VISUAL · PKL 2026/2027</p>
+        <h1>Temukan informasi<br>penempatan PKL.</h1>
+        <p class="hero-description">Cari data siswa menggunakan NIS atau data guru pembimbing menggunakan NIP. Informasi lokasi industri dan penempatan terkait akan ditampilkan.</p>
+        <form class="lookup-form" id="lookup-form">
+          <div class="field-wrap">
+            <label for="lookup-input">NIS SISWA / NIP GURU</label>
+            <div class="input-frame"><span class="input-symbol" aria-hidden="true">⌕</span><input id="lookup-input" type="search" inputmode="numeric" autocomplete="off" placeholder="Masukkan nomor NIS atau NIP" aria-describedby="input-help"><button class="clear-button" id="clear-search" type="button" aria-label="Hapus pencarian" hidden>×</button></div>
+          </div>
+          <button class="lookup-button" type="submit">Cari data <span aria-hidden="true">→</span></button>
+        </form>
+        <p class="input-help" id="input-help">Ketik nomor identitas untuk melihat hasil, atau pilih saran yang muncul.</p>
+      </section>
+      <section class="lookup-results" id="lookup-results" aria-live="polite">
+        <div class="loading-state"><span class="spinner"></span><p>Memuat data pencarian...</p></div>
+      </section>
+      <footer class="lookup-footer"><span>PKL DKV · SMK Negeri 1 Bumijawa</span><span>Pencarian data siswa dan guru pembimbing</span></footer>
+    </main>
+  </body>
+</html>
