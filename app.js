@@ -2,7 +2,7 @@ const SPREADSHEET_ID = "1_NZmXYbtrJdSWfTFaUywgJ8lUpAU8TQMlIg0PsJnhkQ";
 const SHEETS = {
   students: { name: "PDKV", range: "A6:G109" },
   locations: { name: "Plotting_Penerjunan DKV", range: "A5:J55" },
-  contacts: { name: "KONTAK", range: "A1:D96" },
+  contacts: { name: "KONTAK", range: "A1:D106" },
   teachers: { name: "Data_Guru DKV", range: "A5:F25" }
 };
 
